@@ -11,6 +11,7 @@ const LINKS: [string, string, string][] = [
   ["GitHub", "https://github.com/veneito", "github"],
   ["Website", "https://www.veneito.dev", "globe"],
   ["Discord", "https://discord.com/invite/wZph7vyTRH", "discord"],
+  ["Recomp Discord", "https://discord.gg/q39kQyQWPM", "discord"],
   ["Steam", "https://steamcommunity.com/id/veneito", "steam"],
   ["Twitch", "https://twitch.tv/veneitoo", "twitch"],
   ["TikTok", "https://tiktok.com/@veneitooo", "tiktok"],
@@ -50,6 +51,7 @@ const PROJECTS: [string, string, string, string][] = [
   ["EmuHub", "Low-memory emulation hub", "Rust · GPUI", "https://github.com/veneito/EmuHub"],
   ["party-night", "Party games on your TV, phones as controllers", "Rust", "https://github.com/veneito/party-night"],
   ["engage-pc-recomp", "Native Windows port of Fire Emblem Engage", "GitLab", "https://gitlab.com/engage-pc-recomp/engage-pc-recomp"],
+  ["nintendogs-cats-recompiled", "Single-screen PC port of Nintendogs + Cats", "GitLab", "https://gitlab.com/nintendogs-recomp/nintendogs-cats-recompiled"],
   ["pocket-mc", "Host Minecraft servers on Windows", "C#", "https://github.com/veneito/pocket-mc-windows"],
 ];
 
