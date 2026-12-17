@@ -10,7 +10,6 @@ const NAME = "veneito";
 const LINKS: [string, string, string][] = [
   ["GitHub", "https://github.com/veneito", "github"],
   ["Website", "https://www.veneito.dev", "globe"],
-  ["Discord", "https://discord.com/invite/wZph7vyTRH", "discord"],
   ["Recomp Discord", "https://discord.gg/q39kQyQWPM", "discord"],
   ["Steam", "https://steamcommunity.com/id/veneito", "steam"],
   ["Twitch", "https://twitch.tv/veneitoo", "twitch"],
